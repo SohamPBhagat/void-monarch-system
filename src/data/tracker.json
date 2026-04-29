@@ -1,0 +1,115 @@
+{
+  "user": {
+    "level": 0,
+    "xp": 0,
+    "nextLevelXp": 500,
+    "rank": "E-Rank",
+    "title": "Unawakened",
+    "voidCoins": 50,
+    "themeLevel": 0,
+    "breakPermits": 3,
+    "stats": { "int": 5, "str": 5, "sen": 5 },
+    "shadows": [],
+    "penalty": { "active": false, "task": "2 Hours of Revision", "remainingTime": "02:00:00" },
+    "studyHistory": [
+      { "date": "2026-04-06", "hours": 0 },
+      { "date": "2026-04-07", "hours": 0 },
+      { "date": "2026-04-08", "hours": 0 },
+      { "date": "2026-04-09", "hours": 0 },
+      { "date": "2026-04-10", "hours": 0 },
+      { "date": "2026-04-11", "hours": 0 },
+      { "date": "2026-04-12", "hours": 0 },
+      { "date": "2026-04-13", "hours": 0 }
+    ]
+  },
+  "examDate": "2026-05-02T09:00:00",
+  "syllabus": [
+    {
+      "subject": "Blockchain Platforms",
+      "totalProgress": 0,
+      "chapters": [
+        { "name": "UNIT-I: Introduction", "progress": 0, "status": "UNLOCKED", "subTopics": ["BaaS Concepts", "Platform Types", "Adoption Trends"] },
+        { "name": "UNIT-II: Ethereum", "progress": 0, "status": "LOCKED", "subTopics": ["Smart Contracts", "EVM & Gas", "Proof of Stake"] },
+        { "name": "UNIT-III: Hyperledger", "progress": 0, "status": "LOCKED", "subTopics": ["Fabric Architecture", "Chaincode", "Business Apps"] },
+        { "name": "UNIT-IV: Corda & R3", "progress": 0, "status": "LOCKED", "subTopics": ["Privacy Models", "Corda Enterprise", "Financial Cases"] },
+        { "name": "UNIT-V: Public Chains", "progress": 0, "status": "LOCKED", "subTopics": ["BSC & Tron", "Interoperability", "Public vs Private"] }
+      ]
+    },
+    {
+      "subject": "Database Management System",
+      "totalProgress": 0,
+      "chapters": [
+        { "name": "UNIT-I: Foundations", "progress": 0, "status": "UNLOCKED", "subTopics": ["File System vs DBMS", "Data Independence", "Codd's Rules"] },
+        { "name": "UNIT-II: Design", "progress": 0, "status": "LOCKED", "subTopics": ["Entity Relationship", "Super Keys", "Candidate Keys"] },
+        { "name": "UNIT-III: SQL Mastery", "progress": 0, "status": "LOCKED", "subTopics": ["DDL/DML", "Subqueries", "Joins & Views"] },
+        { "name": "UNIT-IV: Normalization", "progress": 0, "status": "LOCKED", "subTopics": ["1NF, 2NF, 3NF", "BCNF", "Lossy vs Lossless"] },
+        { "name": "UNIT-V: Transactions", "progress": 0, "status": "LOCKED", "subTopics": ["ACID Properties", "Concurrency Control", "Deadlocks"] }
+      ]
+    },
+    {
+      "subject": "Data Visualisation (R)",
+      "totalProgress": 0,
+      "chapters": [
+        { "name": "UNIT-I: Analytics Intro", "progress": 0, "status": "UNLOCKED", "subTopics": ["Descriptive/Predictive", "Analytics Workflow", "Data Science Pipeline"] },
+        { "name": "UNIT-II: Data in R", "progress": 0, "status": "LOCKED", "subTopics": ["Data Cleaning", "Dplyr & Tidyr", "Central Tendency"] },
+        { "name": "UNIT-III: Visuals", "progress": 0, "status": "LOCKED", "subTopics": ["GGPlot2 Basics", "Scatter/Boxplots", "Plotly Visuals"] },
+        { "name": "UNIT-IV: Techniques", "progress": 0, "status": "LOCKED", "subTopics": ["T-Tests", "ANOVA", "Logistic Regression"] },
+        { "name": "UNIT-V: Dashboards", "progress": 0, "status": "LOCKED", "subTopics": ["Shiny Components", "Inputs/Outputs", "RMarkdown Reports"] }
+      ]
+    },
+    {
+      "subject": "Discrete Mathematics",
+      "totalProgress": 0,
+      "chapters": [
+        { "name": "UNIT-I: Induction", "progress": 0, "status": "UNLOCKED", "subTopics": ["Logic/Truth Tables", "Finite Induction", "Pascal Triangle"] },
+        { "name": "UNIT-II: Sets", "progress": 0, "status": "LOCKED", "subTopics": ["Power Sets", "Binary Operations", "Venn Diagrams"] },
+        { "name": "UNIT-III: Divisibility", "progress": 0, "status": "LOCKED", "subTopics": ["GCD & LCM", "Euclidean Algorithm", "Prime Theorem"] },
+        { "name": "UNIT-IV: Functions", "progress": 0, "status": "LOCKED", "subTopics": ["Injective/Surjective", "Pigeonhole Principle", "Transitive Relations"] }
+      ]
+    },
+    {
+      "subject": "Fundamentals of IT",
+      "totalProgress": 0,
+      "chapters": [
+        { "name": "UNIT-I: Computer Intro", "progress": 0, "status": "UNLOCKED", "subTopics": ["Generations", "Block Diagram", "Limitations"] },
+        { "name": "UNIT-II: Organization", "progress": 0, "status": "LOCKED", "subTopics": ["Input/Output", "Bus Structure", "CPU Flow"] },
+        { "name": "UNIT-III: Storage", "progress": 0, "status": "LOCKED", "subTopics": ["RAM/ROM types", "Magnetic Disks", "Flash Drives"] },
+        { "name": "UNIT-IV: Software", "progress": 0, "status": "LOCKED", "subTopics": ["System vs Utility", "Compilers/Interpreters", "OS Fundamentals"] },
+        { "name": "UNIT-V: Networking", "progress": 0, "status": "LOCKED", "subTopics": ["Internet Evolution", "Protocols (HTTP/FTP)", "DNS/SMTP"] },
+        { "name": "UNIT-VI: Ethics", "progress": 0, "status": "LOCKED", "subTopics": ["Privacy Concerns", "Digital Divide", "IP Rights"] }
+      ]
+    },
+    {
+      "subject": "Environmental Studies",
+      "totalProgress": 0,
+      "chapters": [
+        { "name": "UNIT-I: Ecosystems", "progress": 0, "status": "UNLOCKED", "subTopics": ["Energy Flow", "Food Chains", "Ecological Pyramids"] },
+        { "name": "UNIT-II: Biodiversity", "progress": 0, "status": "LOCKED", "subTopics": ["Conservation", "Endangered Species", "Hotspots"] },
+        { "name": "UNIT-III: Pollution", "progress": 0, "status": "LOCKED", "subTopics": ["Air/Water Pollution", "Climate Change", "Montreal Protocol"] },
+        { "name": "UNIT-IV: Resources", "progress": 0, "status": "LOCKED", "subTopics": ["Sustainability", "Waste Management", "Solar/Wind Energy"] },
+        { "name": "UNIT-V: Policy", "progress": 0, "status": "LOCKED", "subTopics": ["Environmental Acts", "Field Report", "Case Studies"] }
+      ]
+    },
+    {
+      "subject": "Indian Knowledge System",
+      "totalProgress": 0,
+      "chapters": [
+        { "name": "UNIT-I: IKS Intro", "progress": 0, "status": "UNLOCKED", "subTopics": ["Nature of Knowledge", "Takshashila/Nalanda", "Education Phiosophy"] },
+        { "name": "UNIT-II: Sciences", "progress": 0, "status": "LOCKED", "subTopics": ["Ancient Astronomy", "Aryabhatta/Sawai Jai Singh", "Ayurvedic Medicine"] },
+        { "name": "UNIT-III: Humanities", "progress": 0, "status": "LOCKED", "subTopics": ["Sanskrit/Prakrit", "Vedic Tradition", "Temple Architecture"] }
+      ]
+    }
+  ],
+  "dailyQuests": [
+    { "id": 1, "task": "Study for 6 Hours", "status": "EMPTY", "reward": "100 XP" },
+    { "id": 2, "task": "Zero Waste Hour", "status": "EMPTY", "reward": "50 XP" },
+    { "id": 3, "task": "Clear 1 Sub-topic", "status": "EMPTY", "reward": "30 XP" }
+  ],
+  "shopItems": [
+    { "id": "sh_gacha", "name": "Shadow Soldier Gacha", "price": 150, "desc": "Manifest a random shadow soldier in your army.", "type": "SHADOW" },
+    { "id": "bk_perm", "name": "15-Min Break Permit", "price": 40, "desc": "Unlocks a sanctioned focus break. Max 3/day.", "type": "AID" },
+    { "id": "th_gold", "name": "Monolith Shell: Gold", "price": 100, "desc": "Enchant theme with Golden Divinity.", "type": "COSMETIC", "level": 1 },
+    { "id": "th_crim", "name": "Monolith Shell: Crimson", "price": 250, "desc": "Enchant theme with Blood Lust.", "type": "COSMETIC", "level": 2 },
+    { "id": "th_void", "name": "Monolith Shell: Void", "price": 500, "desc": "The ultimate aesthetic of the Monarch.", "type": "COSMETIC", "level": 3 }
+  ]
+}
