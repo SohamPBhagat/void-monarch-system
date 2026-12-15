@@ -13,8 +13,8 @@
 - 📱 Fully responsive — works on desktop and mobile
 
 ## Tech Stack
-- Next.js
-- Tailwind CSS
+- React + Vite + TypeScript
+- Tailwind CSS 4
 - localStorage for persistence
 
 ## Getting Started
@@ -22,7 +22,7 @@
   npm install
   npm run dev
 
-Open http://localhost:3000
+Open http://localhost:5173
 
 ## Live Demo
 https://void-monarch-system.vercel.app/
